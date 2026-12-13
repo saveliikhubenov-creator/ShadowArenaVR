@@ -1,8 +1,12 @@
 # Shadow Arena VR
 
-[Download the Unity 6.6 project](https://github.com/saveliikhubenov-creator/ShadowArenaVR/raw/refs/heads/main/ShadowArenaVR-Unity-6.6.zip)
+[Download the updated Unity project with Kenney models](https://github.com/saveliikhubenov-creator/ShadowArenaVR/raw/refs/heads/main/ShadowArenaVR-Kenney-Models-Unity.zip)
 
-Original Quest VR fighting prototype with a silhouette arena and controller tracked melee. No copyrighted Shadow Fight models, names, or audio are included.
+Original Quest VR fighting prototype with controller tracked melee. No copyrighted Shadow Fight models, names, or audio are included.
+
+## Models
+
+The project contains 262 FBX models from four Kenney CC0 packs: [Mini Arena](https://kenney.nl/assets/mini-arena), [Mini Dungeon](https://kenney.nl/assets/mini-dungeon), [Mini Characters](https://kenney.nl/assets/mini-characters), and [Fantasy Town Kit](https://kenney.nl/assets/fantasy-town-kit). Three bot models, scenery, and weapons are used in the arena. The remaining models are available in Assets/Resources/Kenney. Original License.txt files are in each pack folder.
 
 ## Controls
 
@@ -27,4 +31,4 @@ At startup the wrist shop is open. Start with 120 coins. Fists are free; knuckle
 3. In Project Settings, enable XR Plug-in Management > OpenXR for Android. Enable the Meta Quest feature group in OpenXR settings. Use Active Input Handling = Both so the desktop preview also works.
 4. Switch Build Profiles to Android and Build And Run to a Quest 2, 3 or 3S in developer mode.
 
-The arena and characters are generated from Unity primitives; no download or asset license is needed. The project was imported and its desktop scene launched in Unity 6000.6.3f1. Quest headset controls and Android build have not been tested. Its hand hits are motion and proximity based, not physical ragdoll collisions. It has no online play or standalone APK yet.
+The updated scene was launched in Unity 6000.6.3f1 and the imported bot and environment models were visible without console errors. Quest headset controls and Android build have not been tested. Hand hits are motion and proximity based, not physical ragdoll collisions. There is no standalone APK yet.

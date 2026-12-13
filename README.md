@@ -1,5 +1,7 @@
 # Shadow Arena VR
 
+[Download the Unity 6.6 project](https://github.com/saveliikhubenov-creator/ShadowArenaVR/raw/refs/heads/main/ShadowArenaVR-Unity-6.6.zip)
+
 Original Quest VR fighting prototype with a silhouette arena and controller tracked melee. No copyrighted Shadow Fight models, names, or audio are included.
 
 ## Controls
@@ -20,9 +22,9 @@ At startup the wrist shop is open. Start with 120 coins. Fists are free; knuckle
 
 ## Unity setup
 
-1. Open the directory in Unity Hub using Unity 6 and install the matching Android Build Support module.
-2. The editor script creates `Assets/Scenes/Arena.unity` on first import. Open the scene and enter Play mode for the desktop preview.
+1. Open the directory in Unity Hub using Unity 6000.6.3f1 and install the matching Android Build Support module.
+2. Open Assets/Scenes/Arena.unity and enter Play mode for the desktop preview.
 3. In Project Settings, enable XR Plug-in Management > OpenXR for Android. Enable the Meta Quest feature group in OpenXR settings. Use Active Input Handling = Both so the desktop preview also works.
 4. Switch Build Profiles to Android and Build And Run to a Quest 2, 3 or 3S in developer mode.
 
-The arena and characters are generated from Unity primitives; no download or asset license is needed. This is a source prototype and has not been compiled or headset tested in this environment. Its hand hits are motion and proximity based, not physical ragdoll collisions. It has no online play or standalone APK yet.
+The arena and characters are generated from Unity primitives; no download or asset license is needed. The project was imported and its desktop scene launched in Unity 6000.6.3f1. Quest headset controls and Android build have not been tested. Its hand hits are motion and proximity based, not physical ragdoll collisions. It has no online play or standalone APK yet.
